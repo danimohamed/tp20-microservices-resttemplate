@@ -1,0 +1,119 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-05T03:46:07.690+01:00  INFO 27760 --- [service-resttemplate] [           main] m.e.s.ServiceRestTemplateApplication     : Starting ServiceRestTemplateApplication v1.0.0 using Java 21.0.7 with PID 27760 (D:\Projects\emsi\S9\JEE-microservice\mlia-mission\labs\tp20-microservices-resttemplate\service-resttemplate\target\service-resttemplate.jar started by moham in D:\Projects\emsi\S9\JEE-microservice\mlia-mission\labs\tp20-microservices-resttemplate\service-resttemplate)
+2026-12-05T03:46:07.697+01:00  INFO 27760 --- [service-resttemplate] [           main] m.e.s.ServiceRestTemplateApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-05T03:46:14.423+01:00  INFO 27760 --- [service-resttemplate] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=c2a0e0f8-7a78-374f-ba0a-00c7d346f589
+2026-12-05T03:46:14.612+01:00  WARN 27760 --- [service-resttemplate] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-12-05T03:46:14.628+01:00  WARN 27760 --- [service-resttemplate] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-05T03:46:15.680+01:00  INFO 27760 --- [service-resttemplate] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8190 (http)
+2026-12-05T03:46:15.763+01:00  INFO 27760 --- [service-resttemplate] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-05T03:46:15.764+01:00  INFO 27760 --- [service-resttemplate] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-12-05T03:46:15.911+01:00  INFO 27760 --- [service-resttemplate] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-05T03:46:15.922+01:00  INFO 27760 --- [service-resttemplate] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 7765 ms
+2026-12-05T03:46:19.902+01:00  INFO 27760 --- [service-resttemplate] [           main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-12-05T03:46:22.587+01:00  INFO 27760 --- [service-resttemplate] [           main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-12-05T03:46:22.765+01:00  INFO 27760 --- [service-resttemplate] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-12-05T03:46:23.239+01:00  WARN 27760 --- [service-resttemplate] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-05T03:46:23.336+01:00  INFO 27760 --- [service-resttemplate] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-05T03:46:24.439+01:00  INFO 27760 --- [service-resttemplate] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-05T03:46:24.452+01:00  INFO 27760 --- [service-resttemplate] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T03:46:24.614+01:00  INFO 27760 --- [service-resttemplate] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-05T03:46:24.615+01:00  INFO 27760 --- [service-resttemplate] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-05T03:46:24.615+01:00  INFO 27760 --- [service-resttemplate] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-05T03:46:24.615+01:00  INFO 27760 --- [service-resttemplate] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-05T03:46:24.615+01:00  INFO 27760 --- [service-resttemplate] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-05T03:46:24.615+01:00  INFO 27760 --- [service-resttemplate] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-05T03:46:24.615+01:00  INFO 27760 --- [service-resttemplate] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-05T03:46:27.308+01:00  INFO 27760 --- [service-resttemplate] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-05T03:46:27.312+01:00  INFO 27760 --- [service-resttemplate] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-05T03:46:27.322+01:00  INFO 27760 --- [service-resttemplate] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-05T03:46:27.332+01:00  INFO 27760 --- [service-resttemplate] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1796438787331 with initial instances count: 0
+2026-12-05T03:46:27.336+01:00  INFO 27760 --- [service-resttemplate] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application SERVICE-RESTTEMPLATE with eureka with status UP
+2026-12-05T03:46:27.338+01:00  INFO 27760 --- [service-resttemplate] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796438787338, current=UP, previous=STARTING]
+2026-12-05T03:46:27.349+01:00  INFO 27760 --- [service-resttemplate] [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_SERVICE-RESTTEMPLATE/localhost:service-resttemplate:8190: registering service...
+2026-12-05T03:46:27.462+01:00  INFO 27760 --- [service-resttemplate] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8190 (http) with context path ''
+2026-12-05T03:46:27.465+01:00  INFO 27760 --- [service-resttemplate] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8190
+2026-12-05T03:46:27.754+01:00  INFO 27760 --- [service-resttemplate] [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_SERVICE-RESTTEMPLATE/localhost:service-resttemplate:8190 - registration status: 204
+2026-12-05T03:46:28.528+01:00  INFO 27760 --- [service-resttemplate] [           main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-12-05T03:46:28.550+01:00  INFO 27760 --- [service-resttemplate] [           main] m.e.s.ServiceRestTemplateApplication     : Started ServiceRestTemplateApplication in 24.268 seconds (process running for 27.502)
+2026-12-05T03:46:57.314+01:00  INFO 27760 --- [service-resttemplate] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-05T03:46:57.314+01:00  INFO 27760 --- [service-resttemplate] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-05T03:46:57.314+01:00  INFO 27760 --- [service-resttemplate] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-05T03:46:57.314+01:00  INFO 27760 --- [service-resttemplate] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-05T03:46:57.314+01:00  INFO 27760 --- [service-resttemplate] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-05T03:46:57.314+01:00  INFO 27760 --- [service-resttemplate] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2026-12-05T03:46:57.314+01:00  INFO 27760 --- [service-resttemplate] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-05T03:46:57.349+01:00  INFO 27760 --- [service-resttemplate] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-05T03:47:00.844+01:00  INFO 27760 --- [service-resttemplate] [nio-8190-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-05T03:47:00.845+01:00  INFO 27760 --- [service-resttemplate] [nio-8190-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-05T03:47:00.846+01:00  INFO 27760 --- [service-resttemplate] [nio-8190-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-05T03:47:01.192+01:00  WARN 27760 --- [service-resttemplate] [nio-8190-exec-2] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: service-client
+2026-12-05T03:47:01.217+01:00 ERROR 27760 --- [service-resttemplate] [nio-8190-exec-2] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.IllegalStateException: No instances available for service-client] with root cause
+
+java.lang.IllegalStateException: No instances available for service-client
+	at org.springframework.cloud.loadbalancer.blocking.client.BlockingLoadBalancerClient.execute(BlockingLoadBalancerClient.java:78) ~[spring-cloud-loadbalancer-4.1.2.jar!/:4.1.2]
+	at org.springframework.cloud.client.loadbalancer.LoadBalancerInterceptor.intercept(LoadBalancerInterceptor.java:55) ~[spring-cloud-commons-4.1.2.jar!/:4.1.2]
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88) ~[spring-web-6.1.6.jar!/:6.1.6]
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72) ~[spring-web-6.1.6.jar!/:6.1.6]
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48) ~[spring-web-6.1.6.jar!/:6.1.6]
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:66) ~[spring-web-6.1.6.jar!/:6.1.6]
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:889) ~[spring-web-6.1.6.jar!/:6.1.6]
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:790) ~[spring-web-6.1.6.jar!/:6.1.6]
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:701) ~[spring-web-6.1.6.jar!/:6.1.6]
+	at ma.emsi.serviceresttemplate.AgenceController.clients(AgenceController.java:34) ~[!/:1.0.0]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255) ~[spring-web-6.1.6.jar!/:6.1.6]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188) ~[spring-web-6.1.6.jar!/:6.1.6]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.20.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.1.6.jar!/:6.1.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar!/:6.1.6]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.1.6.jar!/:6.1.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar!/:6.1.6]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.1.6.jar!/:6.1.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar!/:6.1.6]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.20.jar!/:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
