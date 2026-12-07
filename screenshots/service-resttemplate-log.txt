@@ -117,3 +117,25 @@ java.lang.IllegalStateException: No instances available for service-client
 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.20.jar!/:na]
 	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
 
+2026-12-05T03:51:24.651+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T03:56:24.657+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:01:24.670+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:06:24.685+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:11:24.689+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:16:24.690+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:21:24.702+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:26:24.703+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:31:24.710+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:36:24.717+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:41:24.722+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:46:24.724+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:51:24.738+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T04:56:24.743+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:01:24.754+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:06:24.768+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:11:24.782+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:16:24.784+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:21:24.798+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:26:24.798+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:31:24.799+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-05T05:36:24.804+01:00  INFO 27760 --- [service-resttemplate] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
